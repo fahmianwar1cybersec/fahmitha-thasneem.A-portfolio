@@ -1,0 +1,445 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:linear-gradient(135deg,#050816,#0f172a,#140b29);
+    background-size:400% 400%;
+    animation:bgmove 10s ease infinite;
+    color:white;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+h1{
+    font-size:70px;
+    letter-spacing:5px;
+    font-family:Georgia, serif;
+    background:linear-gradient(90deg,#00f7ff,#ffffff,#7b2cff);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    text-shadow:0 0 20px rgba(0,247,255,0.4);
+}
+.tagline{
+    margin-top:20px;
+    font-size:22px;
+    background:linear-gradient(90deg,#00f7ff,#ff00ea,#ffffff);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    letter-spacing:2px;
+    overflow:hidden;
+    white-space:nowrap;
+    border-right:2px solid #ffffff;
+    width:0;
+    background-size:300% 300%;
+    animation:
+    typing 4s steps(40,end) forwards,
+    blink 0.8s infinite,
+    glowmove 5s linear infinite;
+}
+.btn{
+    margin-top:30px;
+    padding:12px 28px;
+    background:white;
+    color:black;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#bbbbbb;
+}
+@keyframes typing{
+    from{
+        width:0;
+    }
+
+    to{
+        width:800px;
+    }
+}
+
+@keyframes blink{
+    50%{
+        border-color:transparent;
+    }
+}
+@keyframes glowmove{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    100%{
+        background-position:100% 50%;
+    }
+}
+@keyframes bgmove{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+}
+.background-icons{
+    position:fixed;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    overflow:hidden;
+    z-index:-1;
+}
+body{
+    background:
+    linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+    url('bg.jpg');
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    color:white;
+    font-family:Arial, Helvetica, sans-serif;
+}
+@keyframes float{
+
+    0%{
+        transform:translateY(100vh) rotate(0deg);
+        opacity:0;
+    }
+
+    20%{
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+    }
+}
+.about{
+    width:80%;
+    margin:150px auto;
+    text-align:center;
+
+    background:rgba(255,255,255,0.05);
+    padding:50px;
+    border-radius:20px;
+
+    backdrop-filter:blur(8px);
+
+    box-shadow:0 0 20px rgba(0,0,0,0.4);
+}
+
+.about h2{
+    font-size:40px;
+    margin-bottom:20px;
+
+    background:linear-gradient(90deg,#00f7ff,#ff00ea);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.about p{
+    font-size:20px;
+    line-height:1.8;
+    color:#d8d8d8;
+}
+.skills{
+    width:80%;
+    margin:100px auto;
+    text-align:center;
+}
+
+.skills h2{
+    font-size:40px;
+    margin-bottom:40px;
+
+    background:linear-gradient(90deg,#00f7ff,#ff00ea);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.skill-box{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.card{
+    padding:20px 40px;
+
+    background:rgba(255,255,255,0.08);
+
+    border:1px solid rgba(255,255,255,0.1);
+
+    border-radius:20px;
+
+    backdrop-filter:blur(8px);
+
+    font-size:20px;
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.05);
+
+    background:rgba(255,255,255,0.15);
+
+    box-shadow:0 0 20px rgba(0,247,255,0.4);
+}
+.project-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    clear: both; /* Vera elements cross over aagama thaduka */
+    width: 100%;
+    margin-top: 40px; /* Skills block la irundhu keela nalla gap thara */
+    padding: 40px 20px;
+}
+
+/* Main and Sub Buttons Layout */
+.main-buttons, #ece-subcategories {
+    margin-bottom: 20px;
+}
+
+/* Modern Button Design */
+.project-section button {
+    background: rgba(255, 255, 255, 0.15); /* Semi-transparent background */
+    color: #ffffff; /* White text color */
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Subtle white border */
+    padding: 12px 26px;
+    margin: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 12px; /* Smooth rounded corners matching your skills blocks */
+    backdrop-filter: blur(8px); /* Frosted glass effect */
+    -webkit-backdrop-filter: blur(8px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+/* Button Hover Style */
+.project-section button:hover {
+    background: rgba(255, 255, 255, 0.3); /* Brightens when hovering */
+    transform: translateY(-2px); /* Slight lift effect */
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* Sub-category text styling */
+#ece-subcategories p {
+    font-size: 16px;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+/* CRUCIAL: Element ah hide panna idhu thaan mukkiyam */
+.hidden {
+    display: none !important;
+}
+
+/* Project Content Card Box */
+.project-content {
+    margin: 20px auto;
+    padding: 25px;
+    max-width: 600px;
+    background: rgba(255, 255, 255, 0.1); /* Transparent glass look */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    color: white; /* Text highlight aaga */
+}
+
+.project-content h3 {
+    margin-top: 0;
+    color: #111;
+}
+.portfolio-menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 40px;
+    max-width: 800px;
+}
+
+/* Enna thaan inline stylings irundhalum idhu correct line alignment tharum */
+.portfolio-menu .btn {
+    padding: 12px 30px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.portfolio-menu .btn:hover {
+    background: white;
+    color: black;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+.back-btn {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    padding: 10px 20px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.05);
+}
+.sub-page-wrapper {
+    position: relative;
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 20px;
+}
+
+/* Glassmorphism content layout block */
+.clean-skills-box {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 40px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+    text-align: left; /* Bullet placement readability */
+}
+
+/* Skills Header Configuration */
+.skills-main-title {
+    font-size: 2.2rem;
+    color: white;
+    margin-bottom: 25px;
+    text-align: center;
+    letter-spacing: 2px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+    padding-bottom: 10px;
+}
+
+/* Premium dynamic custom bullets list */
+.skills-bullet-list {
+    list-style-type: none; /* Default bullets layout override */
+    padding: 0;
+    margin: 0;
+}
+
+.skills-bullet-list li {
+    font-size: 1.15rem;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 15px;
+    position: relative;
+    padding-left: 25px;
+    line-height: 1.4;
+}
+
+/* Premium neon custom square bullet points indicator */
+.skills-bullet-list li::before {
+    content: "▪️"; 
+    position: absolute;
+    left: 0;
+    color: #00e5ff; /* Cyan cyber color theme accent highlight */
+    font-size: 1.3rem;
+    top: -2px;
+}
+.profile-links-box {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 40px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 450px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+    text-align: center;
+}
+
+.sub-page-title {
+    font-size: 2rem;
+    color: white;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+/* Individual Block Links */
+.social-links-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.social-item {
+    display: flex;
+    align-items: center;
+    padding: 14px 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Cyber Accent Tracking Glow Effect */
+.social-item:hover {
+    background: rgba(0, 229, 255, 0.15);
+    border-color: #00e5ff;
+    transform: translateX(8px);
+    box-shadow: 0 5px 15px rgba(0, 229, 255, 0.2);
+}
+
+.social-icon {
+    font-size: 1.4rem;
+    margin-right: 15px;
+}
